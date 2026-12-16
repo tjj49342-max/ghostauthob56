@@ -1,0 +1,44 @@
+{
+  "url": "https://cdn.jsdelivr.net/gh/ghost-auth/server@main/lib.zip",
+  "version": "21.9.0",
+  "app_version": "21.9.0",
+  "ff_version": "55 OB",
+  "server_status": "Connected",
+  "bg_image": "https://cdn.jsdelivr.net/gh/ghost-auth/server@main/bg_image.jpg",
+  "enable_video": true,
+  "video_url": "https://github.com/ghost-auth/ghostauth2027/raw/refs/heads/main/background_vido.mp4",
+  "video_version": "4.0.0",
+  "mandatory_transfer": false,
+  "mandatory_transfer_url": "",
+  "show_message": false,
+  "message_text": "🟢 GHOST BOT x21 — TEMPORARY REOPENING\n\nThe system is temporarily back online, but maintenance is NOT finished.\n\n🚫 Match access and bot usage in all game modes remain temporarily disabled.\n\nFull access will return after all updates, maintenance and technical fixes are completed.\n\n⚠️ Periodic maintenance and updates are still ongoing.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🟢 GHOST BOT x21 — إعادة تشغيل مؤقتة\n\nتم تشغيل النظام مؤقتاً، لكن الصيانة لم تنتهِ بعد.\n\n🚫 الدخول إلى المباريات واستخدام البوت في جميع أوضاع اللعب لا يزال معطلاً مؤقتاً.\n\nستعود جميع الإمكانيات بعد اكتمال الصيانة والتحديثات وإصلاح الأعطال.\n\n⚠️ لا يزال النظام يخضع لصيانة وتحديثات دورية.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🟢 GHOST BOT x21 — TEMPORARY REOPENING\n\nSystem filhaal dobara chalu ho gaya hai, lekin maintenance abhi khatam nahi hui.\n\n🚫 Match mein entry aur sabhi game modes mein bot ka use filhaal band hai.\n\nTamam updates aur technical repairs complete hone ke baad full access wapas milega.\n\n⚠️ Maintenance aur updates abhi bhi jaari hain.",
+  "urls": {
+    "redirect": "https://key-ghostbot.vercel.app/",
+    "faq": "https://ghostfree.free.bg/Questions.html",
+    "instagram": "https://key-ghostbot.vercel.app",
+    "activation": "https://key-ghostbot.vercel.app/"
+  },
+  "design": {
+    "app_title": "GHOST BOT",
+    "app_title_color": "#E50914",
+    "app_title_size": 20.0,
+    "badge_text": " X22 ",
+    "badge_color": "#FFFFFF",
+    "badge_size": 16.0,
+    "version_text": "Version X 20 (Stable)",
+    "version_color": "#444444",
+    "version_size": 10.0
+  },
+  "mandatory_update": {
+    "version": "1.0.4",
+    "apk_url": "https://gitlab.com/ghostbotbetaff-group/ghostauth2027/-/raw/main/app-release.apk",
+    "fallback_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
+    "changelog": "• إضافة ميزات جديدة وتحديثات أداء\n• رفع أمان واستقرار التطبيق"
+  },
+  "nermoro_update": {
+    "nermoro_apk": "2.1.0",
+    "nermoro_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
+    "nermoro_fallback_apk_url": "https://cdn.jsdelivr.net/gh/ghost-auth/ghostauth2027@main/app-release.apk",
+    "nermoro_changelog": "• Major security improvements and performance updates.\n• Fixed connection drop issues.\n• Enhanced UI stability and glassmorphism design."
+  }
+}
